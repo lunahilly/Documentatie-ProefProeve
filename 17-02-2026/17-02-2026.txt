@@ -1,0 +1,6 @@
+Laravel is opgezet bij iedereen vandaag. 
+Ik ben begonnen aan het design van de landingspagina.
+Zie image 17-02-2026.
+Verder is er een begin gemaakt aan user stories en PVA.
+De rollen zijn verdeeld. 
+Morgen ga ik verder met de rest van de designs. 
