@@ -1,0 +1,35 @@
+Variables voor Proef proeve :
+
+Kleuren {
+
+	Button-primairy : #e11d83,
+	Button-primairy-border : minmax(1px, 0.125em) solid #B7266F ,
+	Basis-wit : #FFF,
+	Basis-zwart : #000,
+	Text-blauw : #374151,
+	Footer-zwart : #202020,
+	
+}
+
+Padding {
+	
+	Padding-xs : 0.125em,	(2px)
+	Padding-s : 0.25em,	(4px)
+	Padding-m : 0.5em,	(8px)
+	Padding-md : 0.75em,	(12px)
+	Padding-l : 1em,	(16px)
+	Padding-xl : 1.25em,	(20px)
+
+}	
+
+Border {
+
+	Standard-border : minmax(1px, 0.125em) solid #000
+	Border-radius-s : 0.25em,	(4px)
+	Border-radius-sm : 0.5em,	(8px)
+	Border-radius-m : 0.625em,	(10px)
+	Border-radius-md : 0.75em,	(12px)
+	Border-radius-l : 1em,		(16px)
+	Border-radius-xl : 1.25em,	(20px)
+
+}

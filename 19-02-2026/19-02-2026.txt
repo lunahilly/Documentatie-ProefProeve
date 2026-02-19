@@ -1,0 +1,15 @@
+Vandaag heb ik het eerste design voor de jaar pagina afgemaakt. 
+Vervolgens zijn alle designs gepresenteerd aan Bart die zijn mening en enige aanpassingen gegeven.
+
+Ook heb ik het basis bestand voor alle SCSS variables gemaakt zodat een aantal mensen verder kunnen coderen. 
+zie scss variables..
+
+De feedback van Bart over design :
+
+- per module een foto toevoegen
+- Lijntje met bolletjes voor fase overgangen. 
+- Mooi overzichtelijk design
+- Duidelijk, niet te veel tekst.
+- Vakken gedeelte uitklapbaar
+- Vakken per stuk uitklapbaar, bovenste rij standaard uitgeklapt, de rest ingeklapt.
+ 
